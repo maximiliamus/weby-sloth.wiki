@@ -1,1 +1,14 @@
-Welcome to the weby-sloth wiki!
+Operations
+* Group
+* Pivot
+
+Functions
+* Accum
+* Avg
+* Count
+* First
+* Max
+* Median
+* Min
+* Mode
+* Sum
