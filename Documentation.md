@@ -1,8 +1,8 @@
-[Operations](Operations)
-* Group
+## Operations
+* [Group](Group)
 * Pivot
 
-Functions
+## Functions
 * Accum
 * Avg
 * Count
