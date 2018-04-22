@@ -1,7 +1,6 @@
-## "Group" operation
-
-Separates data into groups, which can be aggregated with provided functions.
 Operation also known as "group by".
+Separates data into groups, which can be aggregated with provided functions.
+
 
 ### Group list
 
