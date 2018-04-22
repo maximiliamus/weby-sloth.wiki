@@ -5,6 +5,8 @@ Operation also known as "group by".
 
 ### Group list
 
+Calling without "value columns" param just outputs produced goup list.
+
 ```php
 $result = Sloth::from($data)
     ->group('foo')
