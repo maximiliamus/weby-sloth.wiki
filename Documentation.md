@@ -1,6 +1,11 @@
+## Input Data
+* [Array](Array)
+* [Assoc](Assoc)
+* [Object](Object)
+
 ## Operations
 * [Group](Group)
-* Pivot
+* [Pivot](Pivot)
 
 ## Functions
 * Accum

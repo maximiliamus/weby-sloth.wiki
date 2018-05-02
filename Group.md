@@ -1,34 +1,109 @@
 Operation also known as "group by".
+
 Separates data into groups, which can be aggregated with provided functions.
 
-
-### Group list
-
-Calling without "value columns" param just outputs produced goup list.
+### How to list groups
 
 ```php
-$result = Sloth::from($data)
+$sloth = Sloth::from($data)
+    ->group('foo');
+```
+
+<details>
+<summary>```$sloth->print();```</summary>
+```
+foo
+one
+two
+```
+</details>
+
+<details>
+<summary>```print_r($sloth->fetch());```</summary>
+```
+Array
+(
+    [0] => Array
+        (
+            [foo] => one
+        )
+    [1] => Array
+        (
+            [foo] => two
+        )
+)
+```
+</details>
+
+### How to count group rows
+
+```php
+$sloth = Sloth::from($data)
     ->group('foo')
-    ->print()
-    ->fetch();
+    ->count('*');
+```
 
-// Outputs:
-// foo
-// one
-// two
+<details>
+<summary>```$sloth->print();```</summary>
+```
+foo     *
+one     4
+two     5
+```
+</details>
 
-print_r($result);
+<details>
+<summary>```print_r($sloth->fetch());```</summary>
+```
+Array
+(
+    [0] => Array
+        (
+            [foo] => one
+            [*] => 4
+        )
+    [1] => Array
+        (
+            [foo] => two
+            [*] => 5
+        )
+)
+```
+</details>
 
-// Outputs:
-// Array
-// (
-//     [0] => Array
-//         (
-//             [foo] => one
-//         )
-// 
-//     [1] => Array
-//         (
-//             [foo] => two
-//         )
-// )
+### How to count column values
+
+```php
+$sloth = Sloth::from($data)
+    ->group('foo', 'baz')
+    ->count();
+```
+
+<details>
+<summary>```$sloth->print();```</summary>
+```
+foo     baz
+one     3
+two     4
+```
+</details>
+
+<details>
+<summary>```print_r($sloth->fetch());```</summary>
+```
+Array
+(
+    [0] => Array
+        (
+            [foo] => one
+            [baz] => 3
+        )
+    [1] => Array
+        (
+            [foo] => two
+            [baz] => 4
+        )
+)
+```
+</details>
+
