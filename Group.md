@@ -11,7 +11,7 @@ $sloth = Sloth::from($data)
 
 <details>
 <summary>```$sloth->print();```</summary>
-```
+```php
 foo
 one
 two
