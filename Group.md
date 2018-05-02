@@ -24,13 +24,13 @@ two
 Array
 (
     [0] => Array
-        (
-            [foo] => one
-        )
+    (
+        [foo] => one
+    )
     [1] => Array
-        (
-            [foo] => two
-        )
+    (
+        [foo] => two
+    )
 )
 </pre>
 </details>
@@ -58,15 +58,15 @@ two     5
 Array
 (
     [0] => Array
-        (
-            [foo] => one
-            [*] => 4
-        )
+    (
+        [foo] => one
+        [*] => 4
+    )
     [1] => Array
-        (
-            [foo] => two
-            [*] => 5
-        )
+    (
+        [foo] => two
+        [*] => 5
+    )
 )
 </pre>
 </details>
@@ -94,16 +94,15 @@ two     4
 Array
 (
     [0] => Array
-        (
-            [foo] => one
-            [baz] => 3
-        )
+    (
+        [foo] => one
+        [baz] => 3
+    )
     [1] => Array
-        (
-            [foo] => two
-            [baz] => 4
-        )
+    (
+        [foo] => two
+        [baz] => 4
+    )
 )
 </pre>
 </details>
-
