@@ -10,7 +10,7 @@ $sloth = Sloth::from($data)
 ```
 
 <details>
-<summary><pre>$sloth->print();</pre></summary>
+<summary>$sloth->print();</summary>
 <pre>
 foo
 one
@@ -19,8 +19,8 @@ two
 </details>
 
 <details>
-<summary>```print_r($sloth->fetch());```</summary>
-```
+<summary>print_r($sloth->fetch());</summary>
+<pre>
 Array
 (
     [0] => Array
@@ -32,7 +32,7 @@ Array
             [foo] => two
         )
 )
-```
+</pre>
 </details>
 
 ### How to count group rows
@@ -44,17 +44,17 @@ $sloth = Sloth::from($data)
 ```
 
 <details>
-<summary>```$sloth->print();```</summary>
-```
+<summary>$sloth->print();</summary>
+<pre>
 foo     *
 one     4
 two     5
-```
+</pre>
 </details>
 
 <details>
-<summary>```print_r($sloth->fetch());```</summary>
-```
+<summary>print_r($sloth->fetch());</summary>
+<pre>
 Array
 (
     [0] => Array
@@ -68,7 +68,7 @@ Array
             [*] => 5
         )
 )
-```
+</pre>
 </details>
 
 ### How to count column values
@@ -80,17 +80,17 @@ $sloth = Sloth::from($data)
 ```
 
 <details>
-<summary>```$sloth->print();```</summary>
-```
+<summary>$sloth->print();</summary>
+<pre>
 foo     baz
 one     3
 two     4
-```
+</pre>
 </details>
 
 <details>
-<summary>```print_r($sloth->fetch());```</summary>
-```
+<summary>print_r($sloth->fetch());</summary>
+<pre>
 Array
 (
     [0] => Array
@@ -104,6 +104,6 @@ Array
             [baz] => 4
         )
 )
-```
+</pre>
 </details>
 
