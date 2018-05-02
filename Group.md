@@ -10,10 +10,12 @@ $sloth = Sloth::from($data)
 ```
 
 <details>
-<summary>`$sloth->print();`</summary>
+<summary>$sloth->print();</summary>
+<pre>
 foo
 one
 two
+</pre>
 </details>
 
 <details>
