@@ -33,8 +33,7 @@ $result = Sloth::from($data)
     ->first(1)
     ->count(2)
     ->fetch();
-
-
+<br/>
 print_r($result);
 </pre>
 </details>
@@ -62,9 +61,6 @@ Array
 
 ### Array Of Associative Arrays -> Array Of Associative Arrays
 
-Array keys are specified in the operation definition
-when input data is an array of associative arrays.
-
 <details>
 <summary>Input</summary>
 <pre>
@@ -90,7 +86,6 @@ $result = Sloth::from($data)
     ->first('bar')
     ->count('baz')
     ->fetch();
-
 
 print_r($result);
 </pre>
@@ -119,9 +114,6 @@ Array
 
 ### Array Of Objects -> Array Of ArrayObjects
 
-Object properties are specified in the operation definition
-when input data is an array of objects.
-
 <details>
 <summary>Input</summary>
 <pre>
@@ -147,7 +139,6 @@ $result = Sloth::from($data)
     ->first('bar')
     ->count('baz')
     ->fetch();
-
 
 print_r($result);
 </pre>
