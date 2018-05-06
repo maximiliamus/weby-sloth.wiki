@@ -34,6 +34,7 @@ $result = Sloth::from($data)
     ->count(2)
     ->fetch();
 
+
 print_r($result);
 </pre>
 </details>
@@ -89,6 +90,7 @@ $result = Sloth::from($data)
     ->first('bar')
     ->count('baz')
     ->fetch();
+
 
 print_r($result);
 </pre>
@@ -146,12 +148,13 @@ $result = Sloth::from($data)
     ->count('baz')
     ->fetch();
 
+
 print_r($result);
 </pre>
 </details>
 
 <details>
-<summary>Output:</summary>
+<summary>Output</summary>
 <pre>
 Array
 (
