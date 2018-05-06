@@ -25,9 +25,7 @@ $data = [
 </pre>
 </details>
 
-<details>
-<summary>Operation</summary>
-<pre>
+```php
 $result = Sloth::from($data)
     ->group(0, [1, 2])
     ->first(1)
@@ -35,8 +33,7 @@ $result = Sloth::from($data)
     ->fetch();
 
 print_r($result);
-</pre>
-</details>
+```
 
 <details>
 <summary>Output</summary>
@@ -78,9 +75,7 @@ $data = [
 </pre>
 </details>
 
-<details>
-<summary>Operation</summary>
-<pre>
+```php
 $result = Sloth::from($data)
     ->group('foo', ['bar', 'baz'])
     ->first('bar')
@@ -88,8 +83,7 @@ $result = Sloth::from($data)
     ->fetch();
 
 print_r($result);
-</pre>
-</details>
+```
 
 <details>
 <summary>Output</summary>
@@ -131,9 +125,7 @@ $data = [
 </pre>
 </details>
 
-<details>
-<summary>Operation</summary>
-<pre>
+```php
 $result = Sloth::from($data)
     ->group('foo', ['bar', 'baz'])
     ->first('bar')
@@ -141,8 +133,7 @@ $result = Sloth::from($data)
     ->fetch();
 
 print_r($result);
-</pre>
-</details>
+```
 
 <details>
 <summary>Output</summary>
