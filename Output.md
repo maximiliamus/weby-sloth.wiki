@@ -9,7 +9,7 @@ Array of objects | Array of ArrayObjects
 ### Array Of Indexed Arrays -> Array Of Indexed Arrays
 
 <details>
-<summary>Input:</summary>
+<summary>Input</summary>
 <pre>
 $data = [
 	['one', 'A',  1],
@@ -26,7 +26,7 @@ $data = [
 </details>
 
 <details>
-<summary>Code:</summary>
+<summary>Operation</summary>
 <pre>
 $result = Sloth::from($data)
     ->group(0, [1, 2])
@@ -39,7 +39,7 @@ print_r($result);
 </details>
 
 <details>
-<summary>Output:</summary>
+<summary>Output</summary>
 <pre>
 Array
 (
@@ -65,7 +65,7 @@ Array keys are specified in the operation definition
 when input data is an array of associative arrays.
 
 <details>
-<summary>Input:</summary>
+<summary>Input</summary>
 <pre>
 $data = [
 	['foo' => 'one', 'bar' => 'A',  'baz' => 1],
@@ -81,7 +81,9 @@ $data = [
 </pre>
 </details>
 
-```php
+<details>
+<summary>Operation</summary>
+<pre>
 $result = Sloth::from($data)
     ->group('foo', ['bar', 'baz'])
     ->first('bar')
@@ -89,10 +91,11 @@ $result = Sloth::from($data)
     ->fetch();
 
 print_r($result);
-```
+</pre>
+</details>
 
 <details>
-<summary>Output:</summary>
+<summary>Output</summary>
 <pre>
 Array
 (
@@ -118,7 +121,7 @@ Object properties are specified in the operation definition
 when input data is an array of objects.
 
 <details>
-<summary>Input:</summary>
+<summary>Input</summary>
 <pre>
 $data = [
 	(object) ['foo' => 'one', 'bar' => 'A',  'baz' => 1],
@@ -134,7 +137,9 @@ $data = [
 </pre>
 </details>
 
-```php
+<details>
+<summary>Operation</summary>
+<pre>
 $result = Sloth::from($data)
     ->group('foo', ['bar', 'baz'])
     ->first('bar')
@@ -142,7 +147,8 @@ $result = Sloth::from($data)
     ->fetch();
 
 print_r($result);
-```
+</pre>
+</details>
 
 <details>
 <summary>Output:</summary>
