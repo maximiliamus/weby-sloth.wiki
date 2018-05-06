@@ -12,17 +12,17 @@ $sloth = Sloth::from($data)
 ```
 
 <details>
-<summary>```$sloth->print();```</summary>
-```
+<summary>$sloth->print();</summary>
+<pre>
 foo     A       B       C       D
 one     1       1       1       
 two     1       1       1       1
-```
+</pre>
 </details>
 
 <details>
-<summary>```print_r($sloth->fetch());```</summary>
-```
+<summary>print_r($sloth->fetch());</summary>
+<pre>
 Array
 (
     [0] => Array
@@ -42,7 +42,7 @@ Array
             [D] => 7
         )
 )
-```
+</pre>
 </details>
 
 If operation is called without any agregates, then [First](First) agregate is applied by default.
@@ -53,17 +53,17 @@ $sloth = Sloth::from($data)
 ```
 
 <details>
-<summary>```$sloth->print();```</summary>
-```
+<summary>$sloth->print();</summary>
+<pre>
 foo     A       B       C       D
 one     1       2       3       
 two     4       5       6       7
-```
+</pre>
 </details>
 
 <details>
-<summary>```print_r($sloth->fetch());```</summary>
-```
+<summary>print_r($sloth->fetch());</summary>
+<pre>
 Array
 (
     [0] => Array
@@ -83,5 +83,5 @@ Array
             [D] => 7
         )
 )
-```
+</pre>
 </details>
