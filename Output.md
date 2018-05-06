@@ -25,7 +25,8 @@ $data = [
 </pre>
 </details>
 
-Code:
+<details>
+<summary>Code:</summary>
 ```php
 $result = Sloth::from($data)
     ->group(0, [1, 2])
@@ -35,6 +36,7 @@ $result = Sloth::from($data)
 
 print_r($result);
 ```
+</details>
 
 <details>
 <summary>Output:</summary>
