@@ -33,7 +33,7 @@ $result = Sloth::from($data)
     ->first(1)
     ->count(2)
     ->fetch();
-<br/>
+
 print_r($result);
 </pre>
 </details>
