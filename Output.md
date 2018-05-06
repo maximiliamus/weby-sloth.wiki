@@ -8,9 +8,7 @@ Array of objects | Array of ArrayObjects
 
 ### Array Of Indexed Arrays -> Array Of Indexed Arrays
 
-<details>
-<summary>Input</summary>
-<pre>
+```php
 $data = [
 	['one', 'A',  1],
 	['one', null, null],
@@ -22,10 +20,7 @@ $data = [
 	['two', 'C',  6],
 	['two', 'D',  7],
 ];
-</pre>
-</details>
 
-```php
 $result = Sloth::from($data)
     ->group(0, [1, 2])
     ->first(1)
@@ -33,28 +28,24 @@ $result = Sloth::from($data)
     ->fetch();
 
 print_r($result);
-```
 
-<details>
-<summary>Output</summary>
-<pre>
-Array
-(
-    [0] => Array
-        (
-            [0] => one
-            [1] => A
-            [2] => 3
-        )
-    [1] => Array
-        (
-            [0] => two
-            [1] => A
-            [2] => 4
-        )
-)
-</pre>
-</details>
+// Outputs:
+// Array
+// (
+//     [0] => Array
+//         (
+//             [0] => one
+//             [1] => A
+//             [2] => 3
+//         )
+//     [1] => Array
+//         (
+//             [0] => two
+//             [1] => A
+//             [2] => 4
+//         )
+// )
+```
 
 ### Array Of Associative Arrays -> Array Of Associative Arrays
 
