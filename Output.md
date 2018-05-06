@@ -25,7 +25,7 @@ $data = [
 </pre>
 </details>
 
-
+Code:
 ```php
 $result = Sloth::from($data)
     ->group(0, [1, 2])
