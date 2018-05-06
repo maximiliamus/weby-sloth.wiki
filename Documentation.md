@@ -1,7 +1,6 @@
-## Input Data
-* [Array](Array)
-* [Assoc](Assoc)
-* [Object](Object)
+## Data
+* [Input](Input)
+* [Output](Output)
 
 ## Operations
 * [Group](Group)
