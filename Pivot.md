@@ -46,6 +46,7 @@ Array
 </details>
 
 <br/>
+
 If operation is called without any agregates, then [First](First) agregate is applied by default.
 
 ```php
