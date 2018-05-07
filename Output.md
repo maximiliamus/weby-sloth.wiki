@@ -4,9 +4,18 @@ Input data | Output data
 --- | ---
 Array of indexed arrays | Array of indexed arrays
 Array of associative arrays | Array of associative arrays
-Array of objects | Array of ArrayObjects
+Array of objects | Array of [ArrayObject](http://php.net/manual/en/class.arrayobject.php)s
 
-### Array Of Indexed Arrays -> Array Of Indexed Arrays
+By analogy with [Input](Input), for simplicity, we will refer to these output arrays as:
+
+* the indexed output;
+* the associative output;
+* the object output.
+
+> Please note, that indexed and associative arrays are the same
+> in PHP, and here they are just а roughly categorized.
+
+### Indexed Output
 
 ```php
 $data = [
@@ -47,7 +56,7 @@ print_r($result);
 // )
 ```
 
-### Array Of Associative Arrays -> Array Of Associative Arrays
+### Associative Output
 
 ```php
 $data = [
@@ -88,7 +97,7 @@ print_r($result);
 // )
 ```
 
-### Array Of Objects -> Array Of ArrayObjects
+### Object Output
 
 ```php
 $data = [

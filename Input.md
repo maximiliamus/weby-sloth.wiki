@@ -4,13 +4,22 @@ Input data for the Sloth's operations can be:
 * an array of associative arrays;
 * an array of objects.
 
+> Please note, that indexed and associative arrays are the same
+> in PHP, and here they are just а roughly categorized.
+
+Further, for simplicity, we will refer to these input arrays as:
+
+* the indexed input;
+* the associative input;
+* the object input.
+
 Input data from this section is used for all other examples
 in this documentation and further are not specified.
 
-### Array Of Indexed Arrays
+### Indexed Input
 
 Array indexes are specified in the operation definition
-when input data is an array of indexed arrays.
+when the input data is the indexed input.
 
 ```php
 $data = [
@@ -37,10 +46,10 @@ Sloth::from($data)
 // two     A       4
 ```
 
-### Array Of Associative Arrays
+### Associative Input
 
 Array keys are specified in the operation definition
-when input data is an array of associative arrays.
+when the input data is the associative input.
 
 ```php
 $data = [
@@ -67,10 +76,10 @@ Sloth::from($data)
 // two     A       4
 ```
 
-### Array Of Objects
+### Object Input
 
 Object properties are specified in the operation definition
-when input data is an array of objects.
+when the input data is the object input.
 
 ```php
 $data = [
