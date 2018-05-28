@@ -7,8 +7,9 @@
 * [Pivot](Pivot)
 
 ## Functions
-* Accum
+* [Accum](Accum)
 * Avg
+* [Concat](Concat)
 * Count
 * First
 * Max
