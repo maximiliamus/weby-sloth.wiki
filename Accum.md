@@ -1,6 +1,4 @@
-Accumulates column values. Values are accumulated in the array.
-
-### Array Accumulation
+Accumulates the values of a column. The values are accumulated in the resulting array.
 
 ```php
 $sloth = Sloth::from($data)

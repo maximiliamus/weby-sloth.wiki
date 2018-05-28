@@ -8,7 +8,7 @@
 
 ## Functions
 * [Accum](Accum)
-* Avg
+* [Avg](Avg)
 * [Concat](Concat)
 * Count
 * First

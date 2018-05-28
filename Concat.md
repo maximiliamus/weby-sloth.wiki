@@ -1,9 +1,7 @@
-Concatenates column values. Non-array values are converted to string and 
-concatenated into the resulting string. Array values are merged into the resulting array.
+Concatenates the values of a column. The non-array values are converted to string and 
+concatenated into the resulting string. The array values are merged into the resulting array.
 
 > During concatenation the boolean values are converted to '1' for true and '0' for false values.
-
-### Array Accumulation
 
 ```php
 $sloth = Sloth::from($data)
