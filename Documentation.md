@@ -10,7 +10,7 @@
 * [Accum](Accum)
 * [Avg](Avg)
 * [Concat](Concat)
-* Count
+* [Count](Count)
 * First
 * Max
 * Median
