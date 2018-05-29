@@ -12,8 +12,8 @@
 * [Concat](Concat)
 * [Count](Count)
 * [First](First)
-* Max
-* Median
-* Min
-* Mode
-* Sum
+* [Max](Max)
+* [Median](Median)
+* [Min](Min)
+* [Mode](Mode)
+* [Sum](Sum)
