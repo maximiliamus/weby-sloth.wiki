@@ -11,7 +11,7 @@
 * [Avg](Avg)
 * [Concat](Concat)
 * [Count](Count)
-* First
+* [First](First)
 * Max
 * Median
 * Min
